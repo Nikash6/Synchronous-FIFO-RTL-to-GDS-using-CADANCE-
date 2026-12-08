@@ -2,7 +2,7 @@
 
 End-to-end ASIC physical design implementation of a **Synchronous FIFO** using the Cadence digital design toolchain: **Cadence Genus** (logic synthesis & PPA optimization), **Cadence Innovus** (floorplanning, placement, Clock Tree Synthesis, routing, and layout), and **Cadence Tempus** (Static Timing Analysis).
 
-![Layout View](./docs/layout_view.png)
+![Layout View]("E:\DOWNLOAD\Synsc_FIFO_3D.jpeg")
 
 ## Overview
 
